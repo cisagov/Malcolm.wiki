@@ -15,7 +15,7 @@ Here is a small sample of some of the presentations we have lined up:
 * How to use [NetBox](https://cisagov.github.io/Malcolm/docs/asset-interaction-analysis.html#AssetInteractionAnalysis) to inventory your ICS network and how are we making asset description easier for owner/operators
 * CISA & MITRE's new open-source package [ACID](https://github.com/cisagov/ACID): advanced detections & behavioral analysis for OT protocols
 * CISA & INL's new open-source protocol parser toolkit, [Parsnip](https://github.com/cisagov/parsnip): overview & deep-dive demonstration
-* ICS Capture-the-Flag running 8/30-9/4 with live awards presentation at Mal.Con '24
+* ICS Capture-the-Flag running 8/31-9/4 with live awards presentation at Mal.Con '24
 
 ## Help Us Out
 
