@@ -16,7 +16,7 @@ Here is a small sample of some of the presentations we have lined up:
 * CISA & MITRE's new open-source package [ACID](https://github.com/cisagov/ACID): advanced detections & behavioral analysis for OT protocols
 * CISA & INL's new open-source protocol parser toolkit, [Parsnip](https://github.com/cisagov/parsnip): overview & deep-dive demonstration
 * ICS Capture-the-Flag running 8/31-9/4 with live awards presentation at Mal.Con '24
-   *Register for the CTF [here](https://ctftime.org/event/2404)
+   * Register for the CTF [here](https://ctftime.org/event/2404)
 
 ## Help Us Out
 
