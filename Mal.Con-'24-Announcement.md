@@ -22,7 +22,7 @@ Here is a small sample of some of the presentations we have lined up:
 
 A few asks:
 
-* Please take a moment to fill out this [registration survey](https://forms.office.com/Pages/ResponsePage.aspx?id=bOfNPG2UEkq7evydCEI1Ss88WRPn8NRIuiwTHruDKhdUMVdZU0pBNFBKQjVCWU9RODI2SEJMUE0yMi4u) if you plan to attend either in person or remotely.
+* Please take a moment to fill out this [registration attendance link](https://forms.office.com/Pages/ResponsePage.aspx?id=bOfNPG2UEkq7evydCEI1Ss88WRPn8NRIuiwTHruDKhdUMVdZU0pBNFBKQjVCWU9RODI2SEJMUE0yMi4u) if you plan to attend either in person or remotely.
 * Pass this around to others who may be interested!
 
 ## Stay Tuned
