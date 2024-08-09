@@ -1,6 +1,6 @@
 # Mal.Con '24
 
-We're excited to announce **Mal.Con '24**, a conference dedicated to technical discussions, capability demonstrations, and road-mapping future development and training activities for [Malcolm](https://cisagov.github.io/Malcolm/)!
+We're excited to announce **Mal.Con '24**, a technical exchange dedicated to technical discussions, capability demonstrations, and road-mapping future development and training activities for [Malcolm](https://cisagov.github.io/Malcolm/)!
 
 ## Details
 
