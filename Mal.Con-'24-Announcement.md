@@ -5,7 +5,8 @@ We're excited to announce **Mal.Con '24**, a technical exchange dedicated to tec
 ## Details
 
 * When: 9/4/2024
-* Where: Arlington, VA
+* Time: 0800-1700 with no-host social hour following the conference
+* Where: 1110 Glebe Road, Arlington, VA 22201
 * Wear: Casual attire
 
 ## Sneak Peak
