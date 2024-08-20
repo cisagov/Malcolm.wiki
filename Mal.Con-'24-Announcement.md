@@ -5,7 +5,7 @@ We're excited to announce **Mal.Con '24**, a technical exchange dedicated to tec
 ## Details
 
 * When: 9/4/2024
-* Time: 0800-1700 with no-host social hour following the conference
+* Time: 0800-1700 with no-host social hour following the technical exchange
 * Where: 4200 Wilson Blvd, Arlington, VA 22203
 * Wear: Casual attire
 
