@@ -8,7 +8,7 @@ We're excited to announce **Mal.Con '24**, a technical exchange dedicated to tec
 * Time: 0800-1700 with "no-host" social hour following the technical exchange
 * Where: 4200 Wilson Blvd, Arlington, VA 22203
 * Parking: There is parking underneath of the building - once parked please meet one of our staff members in the main lobby and we'll escort up to the conference space. 
-*Public Transportation: The Ballston Metro station is a few blocks from the facility - [WMATA Information](https://www.wmata.com/rider-guide/stations/ballston.cfm)
+* Public Transportation: The Ballston Metro station is a few blocks from the facility - [WMATA Information](https://www.wmata.com/rider-guide/stations/ballston.cfm)
 * Wear: Casual attire
 
 ## Sneak Peak
