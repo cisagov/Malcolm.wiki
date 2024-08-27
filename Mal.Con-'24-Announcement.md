@@ -4,12 +4,27 @@ We're excited to announce **Mal.Con '24**, a technical exchange dedicated to tec
 
 ## Details
 
-* When: 9/4/2024
-* Time: 0800-1700 with "no-host" social hour following the technical exchange
-* Where: 4200 Wilson Blvd, Arlington, VA 22203
-* Parking: There is parking beneath the building - once parked please meet one of our staff members in the main lobby and we'll escort up to the conference space. 
-* Public Transportation: The Ballston Metro station is a few blocks from the facility - [WMATA Information](https://www.wmata.com/rider-guide/stations/ballston.cfm)
-* Wear: Casual attire
+* For Virtual Attendees:
+    * Microsoft Teams Live will be used for the broadcast
+    * Microphones will remain off, and engagement will be through the chat room
+    * The conference link is included in the meeting invite and will be posted temporarily here on the Malcolm GitHub Wiki
+    * A team will monitor the chatroom for virtual attendees
+    * During breaks and lunch, the chat will continue to be monitored, and notifications will be sent when presentations resume
+* For In-Person Attendees:
+    * Location: [4200 Wilson Blvd, Arlington, VA 22203](https://maps.app.goo.gl/DZqro2GdsqG6U5zH9) – 7th Floor Conference Room
+    * Time: Registration begins at 8:00am ET with content from 9:00am-5:00pm ET. See the full schedule below.
+    * Visitors should meet CISA staff in the front lobby to proceed through security and to registration on the 7th floor
+    * Follow general security rules: avoid bringing anything not allowed on a plane
+    * Lunch & Refreshments
+        * Lunch & refreshments will not be provided by CISA       
+        * Attendees will have time to grab lunch from around 12:00-1:15pm ET
+        * There are many lunch options within walking distance & CISA staff can help with recommendations, or you can bring your own and eat in the conference room
+        * We recommend bringing bottled water to the event, although a limited amount of bottled water will be available on-site
+        * Other refreshments will not be available, but there are plenty of coffee shops nearby
+    * Dress: Casual
+    * Getting There
+        * Public Transportation: Ballston Metro Station (Orange/Silver Line)
+        * Parking: Daily Paid Parking is available at 627 N Glebe Rd, Arlington, VA 22203
 
 ## Schedule (Eastern Time)
 
