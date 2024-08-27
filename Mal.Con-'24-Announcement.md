@@ -11,7 +11,7 @@ We're excited to announce **Mal.Con '24**, a technical exchange dedicated to tec
 * Public Transportation: The Ballston Metro station is a few blocks from the facility - [WMATA Information](https://www.wmata.com/rider-guide/stations/ballston.cfm)
 * Wear: Casual attire
 
-## Schedule
+## Schedule (Eastern Time)
 
 |Time Start |Time End   |Duration (min.)|Discussion/Activity                                         |Presenter/Speaker                        |
 |-----------|-----------|--------|------------------------------------------------------------|-----------------------------------------|
