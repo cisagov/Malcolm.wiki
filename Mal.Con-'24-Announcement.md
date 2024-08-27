@@ -34,15 +34,15 @@ We're excited to announce **Mal.Con '24**, a technical exchange dedicated to tec
 |09:00 AM|09:10 AM|10      |Opening Remarks                                             |Shaun Long (CISA)                   |
 |09:10 AM|09:20 AM|10      |Leadership Remarks                                          |EAD Green                                |
 |09:20 AM|09:55 AM|35      |Malcolm Tech Roadmap                                        |Seth Grover (INL) & Shaun Long           |
-|09:55 AM|10:05 AM|10      |Break                                                       |Shaun Long                               |
+|09:55 AM|10:05 AM|10      |Break                                                       |                               |
 |10:05 AM|10:50 AM|45      |[ACID](https://github.com/cisagov/ACID) Zeek Behavior Detections                               |Jake Steele & Jack Cyprus (MITRE)        |
-|10:50 AM|11:00 AM|10      |Break                                                       |Alex Reniers (CISA)                      |
+|10:50 AM|11:00 AM|10      |Break                                                       |                      |
 |11:00 AM|12:00 PM|60      |[Parsnip](https://github.com/cisagov/parsnip) Overview & Use Cases                                |Melanie Pierce & Christopher Becker (INL)|
-|12:00 PM|01:15 PM|75      |Lunch                                                       |Lunch                                    |
+|12:00 PM|01:15 PM|75      |Lunch                                                       |                                     |
 |01:15 PM|01:55 PM|40      |NLP Plugin For Opensearch Dashboards                        |Michelle Dowling (PNNL)                  |
 |01:55 PM|02:10 PM|15      |Malcolm tech improvements from simulated IR & TH engagements|Jason Allnutt (CISA)                     |
 |02:10 PM|02:45 PM|35      |Malcolm usage across Europe; Malcolm/NetBox CSAF plugin         |Jens Weisner (BSI)                       |
-|02:45 PM|03:00 PM|15      |Break                                                       |Alex Reniers                             |
+|02:45 PM|03:00 PM|15      |Break                                                       |                            |
 |03:00 PM|03:40 PM|40      |[NetBox](https://cisagov.github.io/Malcolm/docs/asset-interaction-analysis.html#AssetInteractionAnalysis) - OT Asset Inventory                                 |Sam Lee & Jake Duda (CISA)               |
 |03:40 PM|04:20 PM|40      |Malcolm & EKS in the Cloud                                  |Amazon AWS Team                          |
 |04:20 PM|04:40 PM|20      |PSA – 3 Minutes on Malcolm                                  |Open to Public                           |
