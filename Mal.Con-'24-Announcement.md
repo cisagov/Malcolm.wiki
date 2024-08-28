@@ -32,7 +32,7 @@ We're excited to announce **Mal.Con '24**, a technical exchange dedicated to tec
 |-----------|-----------|--------|------------------------------------------------------------|-----------------------------------------|
 |08:00 AM|09:00 AM|60      |Check-In                                                    |                                         |
 |09:00 AM|09:10 AM|10      |Opening Remarks                                             |Shaun Long (CISA)                   |
-|09:10 AM|09:20 AM|10      |Leadership Remarks                                          |EAD Greene                                |
+|09:10 AM|09:20 AM|10      |Leadership Remarks                                          |EAD Greene (CISA)                                |
 |09:20 AM|09:55 AM|35      |Malcolm Tech Roadmap                                        |Seth Grover (INL) & Shaun Long           |
 |09:55 AM|10:05 AM|10      |Break                                                       |                               |
 |10:05 AM|10:50 AM|45      |[ACID](https://github.com/cisagov/ACID) Zeek Behavior Detections                               |Jake Steele & Jack Cyprus (MITRE)        |
