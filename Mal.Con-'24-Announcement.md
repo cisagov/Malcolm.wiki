@@ -7,7 +7,6 @@ We're excited to announce **Mal.Con '24**, a technical exchange dedicated to tec
 * For Virtual Attendees:
     * [Microsoft Teams Live](https://teams.microsoft.com/l/meetup-join/19%3ameeting_ODU1MDI2NWItMDUzYi00M2E4LWFhMDQtZmQ0ZjFhNTM3OWJj%40thread.v2/0?context=%7B%22Tid%22%3A%223ccde76c-946d-4a12-bb7a-fc9d0842354a%22%2C%22Oid%22%3A%22627ef53f-addb-4a63-8ad4-5e6370af244b%22%2C%22IsBroadcastMeeting%22%3Atrue%2C%22role%22%3A%22a%22%7D&btype=a&role=a) will be used for the broadcast
     * Microphones will remain off, and engagement will be through the chat room
-    * The conference link is included in the meeting invite and will be posted temporarily here on the Malcolm GitHub Wiki
     * A team will monitor the chatroom for virtual attendees
     * During breaks and lunch, the chat will continue to be monitored, and notifications will be sent when presentations resume
 * For In-Person Attendees:
