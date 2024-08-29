@@ -1,6 +1,6 @@
 # Mal.Con24 on September 4th, 2024!
 
-We're excited to announce **Mal.Con '24**, a technical exchange dedicated to technical discussions, capability demonstrations, and road-mapping future development and training activities for [Malcolm](https://cisagov.github.io/Malcolm/)!
+We're excited to announce **Mal.Con24**, a technical exchange dedicated to technical discussions, capability demonstrations, and road-mapping future development and training activities for [Malcolm](https://cisagov.github.io/Malcolm/)!
 
 ## Details
 
