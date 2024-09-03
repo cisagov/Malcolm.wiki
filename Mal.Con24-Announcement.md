@@ -39,7 +39,7 @@ We're excited to announce **Mal.Con24**, a technical exchange dedicated to techn
 |11:00 AM|12:00 PM|60      |[Parsnip](https://github.com/cisagov/parsnip) Overview & Use Cases                                |Melanie Pierce & Christopher Becker (INL)|
 |12:00 PM|01:15 PM|75      |Lunch                                                       |                                     |
 |01:15 PM|01:55 PM|40      |NLP Plugin For Opensearch Dashboards                        |Michelle Dowling (PNNL)                  |
-|01:55 PM|02:10 PM|15      |Malcolm tech improvements from simulated IR & TH engagements|Jason Allnutt (CISA)                     |
+|01:55 PM|02:10 PM|15      |Malcolm & CELR: An Absolute Power Couple|Jason Allnutt (CISA)                     |
 |02:10 PM|02:45 PM|35      |Malcolm usage across Europe; Malcolm/NetBox CSAF plugin         |Jens Weisner (BSI)                       |
 |02:45 PM|03:00 PM|15      |Break                                                       |                            |
 |03:00 PM|03:40 PM|40      |[NetBox](https://cisagov.github.io/Malcolm/docs/asset-interaction-analysis.html#AssetInteractionAnalysis) - Malcolm & Netbox: The Ultimate Team-Up                              |Sam Lee & Jake Duda (CISA)               |
