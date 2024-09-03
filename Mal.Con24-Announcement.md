@@ -44,7 +44,7 @@ We're excited to announce **Mal.Con24**, a technical exchange dedicated to techn
 |02:45 PM|03:00 PM|15      |Break                                                       |                            |
 |03:00 PM|03:40 PM|40      |[NetBox](https://cisagov.github.io/Malcolm/docs/asset-interaction-analysis.html#AssetInteractionAnalysis) - Malcolm & Netbox: The Ultimate Team-Up                              |Sam Lee & Jake Duda (CISA)               |
 |03:40 PM|04:20 PM|40      |The Dynamic Duo of Malcolm & EKS                                 |Emma Harrison & Rajdeep Saha (AWS)                         |
-|04:20 PM|04:40 PM|20      |PSA – 2 Minutes on Malcolm                                  |Open to Public                           |
+|04:20 PM|04:40 PM|20      |Town Hall Session – 2 Minutes on Malcolm                                  |Open to Public                           |
 |04:40 PM|04:50 PM|10      |[CTF](https://ctf.cisaicsctf.com/) Results                                                 |Sara Hudson (INL) & Shaun Long           |
 |04:50 PM|05:00 PM|10      |Closing Remarks                                             |Kim Sanders                              |
 
