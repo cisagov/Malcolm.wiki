@@ -46,8 +46,8 @@ We're excited to announce **Mal.Con24**, a technical exchange dedicated to techn
 |03:40 PM|04:20 PM|40      |The Dynamic Duo of Malcolm & EKS                                 |Emma Harrison & Rajdeep Saha (AWS)                         |
 |04:20 PM|04:40 PM|20      |Town Hall Session – 2 Minutes on Malcolm                                  |Open to Public                           |
 |04:40 PM|04:50 PM|10      |[CTF](https://ctf.cisaicsctf.com/) Results                                                 |Sara Hudson (INL) & Shaun Long           |
-|04:50 PM|05:00 PM|10      |Closing Remarks                                             |Kim Sanders                              |
-
+|04:50 PM|05:00 PM|10      |Closing Remarks                                             |Kim Sanders & Shaun Long                              |
+|05:00 PM|07:30 PM|150     | 'No-Host' Social Hour at Salt Line                         |                                                      |
 ## Sneak Peak
 
 Here is a small sample of some of the presentations we have lined up:
