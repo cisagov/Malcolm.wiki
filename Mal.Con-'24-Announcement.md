@@ -1,1 +1,0 @@
-The Mal.Con24 announcement page [can now be found here](https://github.com/cisagov/Malcolm/wiki/Mal.Con24-Announcement).
