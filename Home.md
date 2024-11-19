@@ -1,1 +1,0 @@
-The Malcolm Wiki is maintained at [Idaho National Lab's fork](https://github.com/idaholab/Malcolm/wiki) downstream.
