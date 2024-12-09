@@ -11,7 +11,8 @@ If you're not looking for training per se, the [Q&A](https://github.com/cisagov/
 * Legend
     - [📔 Malcolm documentation](https://cisagov.github.io/Malcolm/)
     - [📓 External documentation](https://cisagov.github.io/Malcolm/docs/components.html)
-    - [📼 Video](https://www.youtube.com/playlist?list=PL-BF3N9rHBLJLqC5sEh_8GnkepiMkYtx2)
+    - [📼 Malcolm Video](https://www.youtube.com/playlist?list=PL-BF3N9rHBLJLqC5sEh_8GnkepiMkYtx2)
+    - 📺 External video
     - 🔜 Coming soon
 
 | Category       | Topic                                                          | Documentation                                                                                          | Video                                                                                                     |
@@ -53,9 +54,9 @@ If you're not looking for training per se, the [Q&A](https://github.com/cisagov/
 | Arkime         | Connections                                                    | [📔](https://cisagov.github.io/Malcolm/docs/arkime.html#ArkimeConnections)                             | 🔜                                                                                                        |
 | Arkime         | Hunt                                                           | [📔](https://cisagov.github.io/Malcolm/docs/arkime.html#ArkimeHunt)                                    | 🔜                                                                                                        |
 | Arkime         | CyberChef                                                      | [📔](https://cisagov.github.io/Malcolm/docs/cyberchef.html#CyberChef) [📓](https://github.com/gchq/CyberChef?tab=readme-ov-file#cyberchef) | 🔜                                                                    |
-| NetBox         | NetBox Overview                                                | [📔](https://cisagov.github.io/Malcolm/docs/asset-interaction-analysis.html#AssetInteractionAnalysis) [📓](https://netboxlabs.com/docs/netbox/en/stable/) | [📼](https://www.youtube.com/watch?v=4aZu6z71cAM&list=PL-BF3N9rHBLJLqC5sEh_8GnkepiMkYtx2&index=3) |
+| NetBox         | NetBox Overview                                                | [📔](https://cisagov.github.io/Malcolm/docs/asset-interaction-analysis.html#AssetInteractionAnalysis) [📓](https://netboxlabs.com/docs/netbox/en/stable/) [📓](https://netboxlabs.com/zero-to-hero/) | [📼](https://www.youtube.com/watch?v=4aZu6z71cAM&list=PL-BF3N9rHBLJLqC5sEh_8GnkepiMkYtx2&index=3) |
 | NetBox         | NetBox Data Model                                              | [📔](https://cisagov.github.io/Malcolm/docs/asset-interaction-analysis.html)                           | 🔜                                                                                                        
-| NetBox         | Manual Inventory Population                                    | [📔](https://cisagov.github.io/Malcolm/docs/asset-interaction-analysis.html#NetBoxPopManual)           | 🔜                                                                                                        |
+| NetBox         | Manual Inventory Population                                    | [📔](https://cisagov.github.io/Malcolm/docs/asset-interaction-analysis.html#NetBoxPopManual) [📓](https://netboxlabs.com/zero-to-hero/) | 🔜 [📺](https://www.youtube.com/watch?v=zT82jOUCcW4)                                                      |
 | NetBox         | Automatic Inventory Population                                 | [📔](https://cisagov.github.io/Malcolm/docs/asset-interaction-analysis.html#NetBoxPreload)             | 🔜                                                                                                        |
 | NetBox         | Asset Interaction Analysis                                     | [📔](https://cisagov.github.io/Malcolm/docs/asset-interaction-analysis.html#AssetInteractionAnalysis)  | 🔜                                                                                                        |
 | NetBox         | Backing up and Restoring the NetBox Inventory                  | [📔](https://cisagov.github.io/Malcolm/docs/asset-interaction-analysis.html#NetBoxBackup)              | 🔜                                                                                                        |
