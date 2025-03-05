@@ -20,7 +20,7 @@ Welcome to the **Malcolm Newsletter Hub**—your go-to source for the latest upd
 
 ## 🎉 Community & Contributions
 - Malcolm keeps growing, but we need your [input!](https://github.com/cisagov/Malcolm/discussions/categories/success-stories) Share your success stories and feedback to help shape the future of the project—your insights strengthen our case for continued investment. 
-- Most Discussed Issue:** [#583: Using OpenSearch Cluster](https://github.com/cisagov/Malcolm/discussions/583)
+- **Most Discussed Issue:** [#583: Using OpenSearch Cluster](https://github.com/cisagov/Malcolm/discussions/583)
 
 ## 🔥 Security & Industry Trends
 - Check-out the AWS Blog on [Malcolm & EKS](https://aws.amazon.com/blogs/publicsector/the-key-components-of-cisas-malcolm-on-amazon-eks/)
