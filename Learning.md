@@ -6,14 +6,6 @@ Learning topics are also tracked as [issues](https://github.com/cisagov/malcolm/
 
 If you're not looking for training per se, the [Q&A](https://github.com/cisagov/Malcolm/discussions/categories/q-a) and [Troubleshooting](https://github.com/cisagov/Malcolm/discussions/categories/troubleshooting) discussion categories are a great place to go for help. Or, if you have a feature request or think you've found a bug in Malcolm, check out the [Issue Tracker](https://github.com/cisagov/Malcolm/issues).
 
-## Malcolm Orientation
-
-These are some resources for a high-level Malcolm orientation. Use them in combination with the videos in the **Overview** category linked below.
-
-* [Malcolm Orientation - Fact Sheet (PDF)]()
-* [Malcolm Orientation - Trainee Guide (PDF)]()
-* [Malcolm Orientation - Trainee Guide (web-based)]()
-
 ## Learning Modules
 
 * Legend
