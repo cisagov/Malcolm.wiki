@@ -6,6 +6,14 @@ Learning topics are also tracked as [issues](https://github.com/cisagov/malcolm/
 
 If you're not looking for training per se, the [Q&A](https://github.com/cisagov/Malcolm/discussions/categories/q-a) and [Troubleshooting](https://github.com/cisagov/Malcolm/discussions/categories/troubleshooting) discussion categories are a great place to go for help. Or, if you have a feature request or think you've found a bug in Malcolm, check out the [Issue Tracker](https://github.com/cisagov/Malcolm/issues).
 
+## Malcolm Orientation
+
+These are some resources for a high-level Malcolm orientation. Use them in combination with the videos in the **Overview** category linked below.
+
+* [Malcolm Orientation - Fact Sheet (PDF)]()
+* [Malcolm Orientation - Trainee Guide (PDF)]()
+* [Malcolm Orientation - Trainee Guide (web-based)]()
+
 ## Learning Modules
 
 * Legend
@@ -13,7 +21,6 @@ If you're not looking for training per se, the [Q&A](https://github.com/cisagov/
     - [📓 External documentation](https://cisagov.github.io/Malcolm/docs/components.html)
     - [📼 Malcolm Video](https://www.youtube.com/playlist?list=PL-BF3N9rHBLJLqC5sEh_8GnkepiMkYtx2)
     - 📺 External video
-    - 🌎 External link
     - 🔜 Coming soon
 
 | Category       | Topic                                                          | Documentation                                                                                          | Video                                                                                                     |
@@ -42,7 +49,7 @@ If you're not looking for training per se, the [Q&A](https://github.com/cisagov/
 | Configuration  | Managing OpenSearch/Elasticsearch Indexes                      | [📔](https://cisagov.github.io/Malcolm/docs/index-management.html) [📔](https://cisagov.github.io/Malcolm/docs/malcolm-config.html#DiskUsage) | 🔜                                                                 |
 | Configuration  | Using Custom Rules and Scripts                                 | [📔](https://cisagov.github.io/Malcolm/docs/custom-rules.html#CustomRulesAndScripts)                   | 🔜                                                                                                        |
 | Dashboards     | OpenSearch Dashboards Overview                                 | [📔](https://cisagov.github.io/Malcolm/docs/dashboards.html) [📓](https://opensearch.org/docs/latest/dashboards/) | [📼](https://www.youtube.com/watch?v=kEbyMGWoFwY&list=PL-BF3N9rHBLJLqC5sEh_8GnkepiMkYtx2&index=2)         |
-| Dashboards     | Pre-Built Dashboards                                           | [📔](https://cisagov.github.io/Malcolm/docs/dashboards.html#PrebuiltVisualizations) [📓](https://cisagov.github.io/Malcolm/docs/protocols.html) | 🔜                                                                                                        |
+| Dashboards     | Pre-Built Dashboards                                           | [📔](https://cisagov.github.io/Malcolm/docs/dashboards.html#PrebuiltVisualizations) [📔](https://cisagov.github.io/Malcolm/docs/protocols.html) | 🔜                                                                                                        |
 | Dashboards     | Queries and Filters                                            | [📔](https://cisagov.github.io/Malcolm/docs/queries-cheat-sheet.html#SearchCheatSheet) [📓](https://opensearch.org/docs/latest/dashboards/discover/time-filter/) [📓](https://opensearch.org/docs/latest/dashboards/#discover-and-dashboard-search-bar) [📓](https://opensearch.org/docs/latest/dashboards/dql/) [📓](https://lucene.apache.org/core/2_9_4/queryparsersyntax.html) [📓](https://opensearch.org/docs/latest/dashboards/query-workbench/) [📓](https://opensearch.org/docs/latest/search-plugins/sql/sql/index/) [📓](https://opensearch.org/docs/latest/search-plugins/sql/ppl/index/) | 🔜                                                                                                        |
 | Dashboards     | Security-focused Dashboards                                    | 🔜                                                                                                     | 🔜                                                                                                        |
 | Dashboards     | Discover                                                       | [📔](https://cisagov.github.io/Malcolm/docs/dashboards.html#Discover)                                  | 🔜                                                                                                        |
