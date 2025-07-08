@@ -6,14 +6,6 @@ Learning topics are also tracked as [issues](https://github.com/cisagov/malcolm/
 
 If you're not looking for training per se, the [Q&A](https://github.com/cisagov/Malcolm/discussions/categories/q-a) and [Troubleshooting](https://github.com/cisagov/Malcolm/discussions/categories/troubleshooting) discussion categories are a great place to go for help. Or, if you have a feature request or think you've found a bug in Malcolm, check out the [Issue Tracker](https://github.com/cisagov/Malcolm/issues).
 
-## Malcolm Orientation
-
-These are some resources for a high-level Malcolm orientation. Use them in combination with the videos in the **Overview** category linked below.
-
-* [Malcolm Orientation - Fact Sheet (PDF)](https://github.com/user-attachments/files/21123279/Malcolm.Orienation_R01M01_.Malcom.Fact.Sheet.CourseVersion.pdf)
-* [Malcolm Orientation - Trainee Guide (PDF)](https://github.com/user-attachments/files/21123291/Malcolm.Orientation_R01M01_.Training.Guide_Final.pdf)
-* [Malcolm Orientation - Trainee Guide (web-based)](https://360.articulate.com/review/content/f4151922-b5fa-470e-bbca-a505b191b72c/review)
-
 ## Learning Modules
 
 * Legend
@@ -21,6 +13,7 @@ These are some resources for a high-level Malcolm orientation. Use them in combi
     - [📓 External documentation](https://cisagov.github.io/Malcolm/docs/components.html)
     - [📼 Malcolm Video](https://www.youtube.com/playlist?list=PL-BF3N9rHBLJLqC5sEh_8GnkepiMkYtx2)
     - 📺 External video
+    - 🌎 External link
     - 🔜 Coming soon
 
 | Category       | Topic                                                          | Documentation                                                                                          | Video                                                                                                     |
@@ -30,7 +23,8 @@ These are some resources for a high-level Malcolm orientation. Use them in combi
 | Overview       | Malcolm Background                                             |                                                                                                        | [📼](https://www.youtube.com/watch?v=E-Z7xLzrzZM&list=PL-BF3N9rHBLJLqC5sEh_8GnkepiMkYtx2&index=12) |
 | Overview       | Malcolm Software Overview                                      |                                                                                                        | [📼](https://www.youtube.com/watch?v=plz2n8VV800&list=PL-BF3N9rHBLJLqC5sEh_8GnkepiMkYtx2&index=17) |
 | Overview       | Malcolm Definitions Overview                                   |                                                                                                        | [📼](https://www.youtube.com/watch?v=Eye9Ox5HWlc&list=PL-BF3N9rHBLJLqC5sEh_8GnkepiMkYtx2&index=18) |
-| General        | Malcolm Technical Workshop                                     | 🔜                                                                                                     | 🔜                                                                                                        |
+| Training       | [Malcolm Orientation Workshop](https://github.com/cisagov/Malcolm/wiki/Malcolm-Orientation-Training-Resources) | [📔](https://github.com/user-attachments/files/21123279/Malcolm.Orienation_R01M01_.Malcom.Fact.Sheet.CourseVersion.pdf)[📔](https://github.com/user-attachments/files/21123291/Malcolm.Orientation_R01M01_.Training.Guide_Final.pdf)[🌎](https://360.articulate.com/review/content/f4151922-b5fa-470e-bbca-a505b191b72c/review) ||
+| Training       | Malcolm Technical Workshop                                     | 🔜                                                                                                     | 🔜                                                                                                        |
 | Installation   | Installing Malcolm Using the Installation ISO                  | [📔](https://cisagov.github.io/Malcolm/docs/malcolm-hedgehog-e2e-iso-install.html#InstallationExample) [📔](https://cisagov.github.io/Malcolm/docs/download.html#DownloadISOs) [📔](https://cisagov.github.io/Malcolm/docs/malcolm-iso.html#ISO) | [📼](https://www.youtube.com/watch?v=glC8JWw8nFM&list=PL-BF3N9rHBLJLqC5sEh_8GnkepiMkYtx2&index=5) |
 | Installation   | Installing Malcolm on Linux Using Docker                       | [📔](https://cisagov.github.io/Malcolm/docs/ubuntu-install-example.html#InstallationExample) [📔](https://cisagov.github.io/Malcolm/docs/quickstart.html#GetMalcolm) | [📼](https://www.youtube.com/watch?v=WB3Qu7M7C7g&list=PL-BF3N9rHBLJLqC5sEh_8GnkepiMkYtx2&index=6) |
 | Installation   | Installing Malcolm on Microsoft Windows Using WSL & Docker     | [📔](https://cisagov.github.io/Malcolm/docs/host-config-windows.html#HostSystemConfigWindows)          | [📼](https://www.youtube.com/watch?v=k0zbmas2jWM&list=PL-BF3N9rHBLJLqC5sEh_8GnkepiMkYtx2&index=7)                                                         |
