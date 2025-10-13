@@ -11,7 +11,7 @@ If you're not looking for training per se, the [Q&A](https://github.com/cisagov/
 * Legend
     - [📔 Malcolm documentation](https://cisagov.github.io/Malcolm/)
     - [📓 External documentation](https://cisagov.github.io/Malcolm/docs/components.html)
-    - [📼 Malcolm Video](https://www.youtube.com/playlist?list=PL-BF3N9rHBLJLqC5sEh_8GnkepiMkYtx2)
+    - [📼 Malcolm Video](https://www.youtube.com/@malcolmnetworktrafficanalysis/videos)
     - 📺 External video
     - 🔜 Coming soon
 
